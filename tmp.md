@@ -1,0 +1,1 @@
+Zen is a later form of Buddhism that differs from the earlier Hinayana/Theravada Tradition. In [the Dhamma of Python](https://github.com/metaperl/python-dhamma/wiki/V1) I provide a fresh look at the metaphysics underlying modern Python software engineering.
