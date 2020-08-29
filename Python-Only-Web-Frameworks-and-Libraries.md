@@ -1,7 +1,7 @@
 * Anvil
-* Nagare
+* Nagare - http://naga.re
 * Remi
 * AnPyLar
-* Transcrypt
+* Transcrypt - https://www.transcrypt.org
 * Brython
 * 
