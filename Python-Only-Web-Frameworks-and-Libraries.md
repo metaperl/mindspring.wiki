@@ -10,3 +10,6 @@
 * Brython - https://brython.info
 * Reahl - https://www.reahl.org
 * PyJS (formerly PyJamas) - http://pyjs.org
+* Skulpt - https://skulpt.org
+* Beeware - https://beeware.org
+* Pyodide - https://github.com/iodide-project/pyodide
