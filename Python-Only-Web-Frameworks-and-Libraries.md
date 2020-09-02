@@ -5,4 +5,4 @@
 * Remi - https://github.com/dddomodossola/remi
 * AnPyLar - https://www.anpylar.com
 * Brython - https://brython.info
-* 
+* PyJS (formerly PyJamas) - http://pyjs.org
