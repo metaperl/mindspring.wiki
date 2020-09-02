@@ -6,6 +6,7 @@
 * Anvil - https://anvil.works
 * Nagare - http://naga.re
 * Remi - https://github.com/dddomodossola/remi
+* Dash - https://plotly.com/dash/
 * AnPyLar - https://www.anpylar.com
 * Brython - https://brython.info
 * Reahl - https://www.reahl.org
