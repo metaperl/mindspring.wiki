@@ -14,3 +14,4 @@
 * Skulpt - https://skulpt.org
 * Beeware - https://beeware.org
 * Pyodide - https://github.com/iodide-project/pyodide
+* Panel - https://panel.holoviz.org/index.html
