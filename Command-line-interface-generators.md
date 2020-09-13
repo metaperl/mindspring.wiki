@@ -11,5 +11,5 @@
 * https://github.com/docopt/docopt
 * http://werkzeug.pocoo.org/documentation/script
 * https://github.com/muromec/consoleargs
-* 
+* https://awesome-python.com/#command-line-interface-development
 * https://pypi.org/project/cliglue/
