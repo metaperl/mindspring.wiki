@@ -8,7 +8,7 @@
 
 ## python is a multi-paradigm-language
 
-Why have a language with OO, functional and procedural support is there is only one way to do things? That sounds like something someone from the Haskell world would say.
+Why have a language with OO, functional and procedural support is there is only one way to do things? If you only want one way to do things, then choose Prolog or Haskell.
 
 # "Flat is better than nested."
 
@@ -16,7 +16,7 @@ What is better flat than nested? Certainly not data structures or a well-normali
 
 Certainly not [a complex problem solved with SQLAlchemy](https://www.kite.com/blog/python/sqlalchemy/).
 
-A module decomposition of a problem is nested, not flat.
+A modular decomposition of a problem is nested, not flat.
 
 Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk.
 
