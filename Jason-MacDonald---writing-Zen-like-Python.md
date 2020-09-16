@@ -8,9 +8,9 @@ Emphasizes "readability counts" over all other aphorisms.
 > Clever is the antithesis to Pythonic code.
 
 > The Zen is eternally unfinished
-Python is eternally unfinished
-Pythonic contains the Zen
-The Zen does not contain Pythonic
+> Python is eternally unfinished
+> Pythonic contains the Zen
+> The Zen does not contain Pythonic
 
 
 https://dev.to/codemouse92/writing-zenlike-python-talk-14j0
