@@ -1,4 +1,4 @@
-# There should be one-- and preferably only one --obvious way to do it.
+# "There should be one-- and preferably only one --obvious way to do it."
 
 ## So should `map` be removed from Python and only list comprehensions exist?
 
@@ -9,4 +9,14 @@
 ## python is a multi-paradigm-language
 
 Why have a language with OO, functional and procedural support is there is only one way to do things? That sounds like something someone from the Haskell world would say.
+
+# "Flat is better than nested."
+
+What is better flat than nested? Certainly not data structures or a well-normalized OLTP database schema?
+
+Certainly not [a complex problem solved with SQLAlchemy](https://www.kite.com/blog/python/sqlalchemy/).
+
+A module decomposition of a problem is nested, not flat.
+
+Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk.
 
