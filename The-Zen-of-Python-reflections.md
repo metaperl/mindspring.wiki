@@ -12,7 +12,7 @@ Why have a language with OO, functional and procedural support is there is only 
 
 # "Flat is better than nested."
 
-Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk writing Zenlike Python, where, unfortunately he conflates the terms "Pythonic" and "Zen of Python" as being equivalent.
+Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk writing Zenlike Python.
 
 ## When is better flat than nested? 
 
