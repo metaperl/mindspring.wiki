@@ -12,11 +12,23 @@ Why have a language with OO, functional and procedural support is there is only 
 
 # "Flat is better than nested."
 
-What is better flat than nested? Certainly not data structures or a well-normalized OLTP database schema?
+Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk writing Zenlike Python, where, unfortunately he conflates the terms "Pythonic" and "Zen of Python" as being equivalent.
 
-Certainly not [a complex problem solved with SQLAlchemy](https://www.kite.com/blog/python/sqlalchemy/).
+## When is better flat than nested? 
+
+Certainly not data structures or a well-normalized OLTP database schema?
 
 A modular decomposition of a problem is nested, not flat.
 
-Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk.
+
+### SQLAlchemy is as Pythonic as it gets, but it is not Zen-of-Python certified...
+because it uses hierarchical object trees to get the job done. Witness [a complex problem solved with SQLAlchemy](https://www.kite.com/blog/python/sqlalchemy/).
+
+#### PyDAL is Pythonic but flat
+
+PyDAL, the [database abstraction layer](https://speakerdeck.com/zzzeek/introduction-to-sqlalchemy-pycon-2013?slide=9) extracted from the web2py webapp framework. Is quite Pythonic. But it models databases in a flat as opposed to nested manner.
+
+So Python libraries can be Pythonic regardless of whether they are flat or not.
+
+
 
