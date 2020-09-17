@@ -10,6 +10,13 @@
 
 Why have a language with OO, functional and procedural support is there is only one way to do things? If you only want one way to do things, then choose Prolog or Haskell.
 
+
+
+
+## What is the one-way to format strings
+
+As noted by [Abdur-Rahmaan Janhangeer, who noted it from Victor Stinner,](https://dev.to/abdurrahmaanj/the-zen-of-python-as-related-by-masters-1p9i) - strings are one place where there is clearly more than one way to do it.
+
 # "Flat is better than nested."
 
 Jason MacDonald [has an excellent example of flat better than nested](https://youtu.be/ZHY5SCBckwg?t=1512) in his PyCon talk writing Zenlike Python.
