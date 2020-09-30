@@ -15,4 +15,9 @@ https://github.com/spotify/luigi
 
 both are more limited than Luigi, although all 3 bake in support for Hadoop in different ways.
 
+# X vs Y??
+
+1. [This article](https://towardsdatascience.com/data-pipelines-luigi-airflow-everything-you-need-to-know-18dc741449b7) shows how composable and elegant Airflow is compared to Airflow.
+1. In this [podcast](https://soundcloud.com/the-airflow-podcast/episode-4-competitors) the Luigi creator discusses airflow.
+
 
