@@ -1,7 +1,9 @@
 
 * Apache Nifi - https://nifi.apache.org/index.html
 
-* Airflow - https://airflow.apache.org
+# Airflow - https://airflow.apache.org
+
+Newer than Luigi. Appears to have [more 3rd party support than Luigi](https://github.com/spotify/luigi/issues?q=airflow).
 
 #  Luigi 
 
