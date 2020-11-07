@@ -31,6 +31,22 @@ that I invoked like this: `x()`
 
 Is there anyway to catch such things in Python
 
+# Invoking a method that is not in the parent classes anymore
+
+I refactored my code so that `methodName` was changed to `method_name` in all cases but one. 
+At runtime, my code failed because I forgot to change that one invocation. 
+
+## Any way to catch non-existent methods?
+
+# Invoking Method with wrong argument type (Case 2)
+
+In another case, a method expected a string as input, but received a `datetime.datetime` instance.
+Is there anyway to catch problems like this via static analysis?
+
+
+
+
+
 
 ## This led to a runtime failure.
 
