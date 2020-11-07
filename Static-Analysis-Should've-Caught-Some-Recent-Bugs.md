@@ -16,6 +16,10 @@ x('asasd', 'adfadfa')
 
 because I forgot the square brackets.
 
+## I wish I had caught this at release time instead of at run-time!
+
+Is there some way to catch things like this is Python before run-time?
+
 # Invoking a method without a required argument
 
 In another case, I had a method like this:
