@@ -50,9 +50,3 @@ _Is there anyway to catch problems like this via static analysis?_
 
 
 
-
-
-## This led to a runtime failure.
-
-Any way to catch this with static analysis in Python?
-
