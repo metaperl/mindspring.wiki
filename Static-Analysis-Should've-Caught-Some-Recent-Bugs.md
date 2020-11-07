@@ -16,6 +16,22 @@ x('asasd', 'adfadfa')
 
 because I forgot the square brackets.
 
+# Invoking a method without a required argument
+
+In another case, I had a method like this:
+
+```python
+def x(y):
+    ...
+```
+
+that I invoked like this: `x()`
+
+## This should've been caught at static analysis time.
+
+Is there anyway to catch such things in Python
+
+
 ## This led to a runtime failure.
 
 Any way to catch this with static analysis in Python?
